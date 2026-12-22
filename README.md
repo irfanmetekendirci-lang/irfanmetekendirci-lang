@@ -8,17 +8,17 @@ On the project committee of YAZGİT, the university's AI and image processing co
 
 **What I work on**
 
-<img src="./assets/vision.svg" width="20" align="absmiddle" alt=""> &nbsp;**Image processing** &nbsp;hand tracking, sign language, object detection (Python, OpenCV, YOLO)
+<img src="./assets/vision.svg" width="20" align="absmiddle" alt=""> &nbsp;**Image processing** &nbsp;Hand tracking, sign language, object detection (Python, OpenCV, YOLO)
 
-<img src="./assets/rover.svg" width="20" align="absmiddle" alt=""> &nbsp;**Rover and ROS 2** &nbsp;robot software
+<img src="./assets/rover.svg" width="20" align="absmiddle" alt=""> &nbsp;**Rover and ROS 2** &nbsp;Robot software
 
-<img src="./assets/plc.svg" width="20" align="absmiddle" alt=""> &nbsp;**PLC** &nbsp;industrial automation
+<img src="./assets/plc.svg" width="20" align="absmiddle" alt=""> &nbsp;**PLC** &nbsp;Industrial automation
 
-<img src="./assets/linux.svg" width="20" align="absmiddle" alt=""> &nbsp;**Linux** &nbsp;development on Ubuntu
+<img src="./assets/linux.svg" width="20" align="absmiddle" alt=""> &nbsp;**Linux** &nbsp;Development on Ubuntu
 
-<img src="./assets/teknofest.svg" width="20" align="absmiddle" alt=""> &nbsp;**TEKNOFEST** &nbsp;competition projects
+<img src="./assets/teknofest.svg" width="20" align="absmiddle" alt=""> &nbsp;**TEKNOFEST** &nbsp;Competition projects
 
-<img src="./assets/web.svg" width="20" align="absmiddle" alt=""> &nbsp;**Web panel** &nbsp;a panel project of my own
+<img src="./assets/web.svg" width="20" align="absmiddle" alt=""> &nbsp;**Web panel** &nbsp;A panel project of my own
 
 <img src="./assets/mobile.svg" width="20" align="absmiddle" alt=""> &nbsp;**Mobile apps** &nbsp;Flutter and Dart, on my own and in a team
 
