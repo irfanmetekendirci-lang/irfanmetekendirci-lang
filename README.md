@@ -1,16 +1,25 @@
-## Hi there 👋
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/points-dark.svg">
+<img src="./assets/points-light.svg" width="400" alt="21 dots that turn from a hand into a rover, a PLC ladder, a phone and a rocket">
+</picture>
 
-<!--
-**irfanmetekendirci-lang/irfanmetekendirci-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Ankara University, 2025–2029.  
+On the project committee of YAZGİT, the university's AI and image processing community.
 
-Here are some ideas to get you started:
+**What I work on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="./assets/vision.svg" width="20" align="absmiddle" alt=""> &nbsp;**Image processing** &nbsp;hand tracking, sign language, object detection (Python, OpenCV, YOLO)
+
+<img src="./assets/rover.svg" width="20" align="absmiddle" alt=""> &nbsp;**Rover and ROS 2** &nbsp;robot software
+
+<img src="./assets/plc.svg" width="20" align="absmiddle" alt=""> &nbsp;**PLC** &nbsp;industrial automation
+
+<img src="./assets/linux.svg" width="20" align="absmiddle" alt=""> &nbsp;**Linux** &nbsp;development on Ubuntu
+
+<img src="./assets/teknofest.svg" width="20" align="absmiddle" alt=""> &nbsp;**TEKNOFEST** &nbsp;competition projects
+
+<img src="./assets/web.svg" width="20" align="absmiddle" alt=""> &nbsp;**Web panel** &nbsp;a panel project of my own
+
+<img src="./assets/mobile.svg" width="20" align="absmiddle" alt=""> &nbsp;**Mobile apps** &nbsp;Flutter and Dart, on my own and in a team
+
+[LinkedIn](https://www.linkedin.com/in/irfan-mete-kendirci-891427350)
